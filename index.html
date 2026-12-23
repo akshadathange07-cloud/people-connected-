@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PeopleConnect Matrimony</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>♥ PeopleConnect Matrimony</h1>
+    <p>Find Your Perfect Life Partner</p>
+</header>
+
+<nav>
+    <button data-page="home">Home</button>
+    <button data-page="profile">Create Biodata</button>
+    <button data-page="search">Find Partner</button>
+    <button data-page="interests">My Interests</button>
+</nav>
+
+<main>
+
+<section id="home" class="page active">
+    <div class="hero">
+        <h2>Welcome to PeopleConnect Matrimony</h2>
+        <p>Start your journey towards finding a life partner.</p>
+        <button data-page="search">Explore Profiles</button>
+    </div>
+
+    <h2>Featured Profiles</h2>
+    <div id="featuredProfiles" class="profile-grid"></div>
+</section>
+
+<section id="profile" class="page">
+    <h2>Create Your Marriage Biodata</h2>
+    <p>Fill in your details. Only adults aged 18 or above can create profiles.</p>
+
+    <form id="biodataForm">
+        <label>Full Name</label>
+        <input id="fullName" required maxlength="60" placeholder="Enter full name">
+
+        <label>Age (18 or above)</label>
+        <input id="age" type="number" min="18" max="100" required>
+
+        <label>Gender</label>
+        <select id="gender" required>
+            <option value="">Select gender</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label>Looking for</label>
+        <select id="lookingFor" required>
+            <option value="">Select preference</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Any</option>
+        </select>
+
+        <label>City</label>
+        <input id="city" required placeholder="Enter your city">
+
+        <label>Education</label>
+        <input id="education" required placeholder="Your education">
+
+        <label>Occupation</label>
+        <input id="occupation" required placeholder="Your job or profession">
+
+        <label>Height (optional)</label>
+        <input id="height" placeholder="Example: 5 ft 5 in">
+
+        <label>About Yourself</label>
+        <textarea id="about" required maxlength="500"
+                  placeholder="Tell others about yourself"></textarea>
+
+        <label>Profile Photo URL (optional)</label>
+        <input id="photo" type="url" placeholder="Paste an image URL">
+
+        <label class="consent">
+            <input type="checkbox" id="adultConfirm" required>
+            I confirm that I am 18 years or older and agree to share these details in this demo.
+        </label>
+
+        <button type="submit">Save My Biodata</button>
+    </form>
+
+    <div id="profileStatus"></div>
+</section>
+
+<section id="search" class="page">
+    <h2>Find Your Life Partner</h2>
+
+    <input id="searchName" placeholder="Search by name or city">
+
+    <div class="filters">
+        <select id="genderFilter">
+            <option value="">All profiles</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <input id="minAge" type="number" min="18" placeholder="Minimum age">
+        <input id="maxAge" type="number" min="18" placeholder="Maximum age">
+    </div>
+
+    <div id="allProfiles" class="profile-grid"></div>
+</section>
+
+<section id="interests" class="page">
+    <h2>My Interests</h2>
+    <p>Profiles you have expressed interest in:</p>
+    <div id="interestList"></div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 PeopleConnect Matrimony</p>
+    <p>Connect with respect. Choose with care.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
